@@ -8,11 +8,10 @@
     - Backend
     - Database
     - Cloud
-- Functional requirements (can be own page)
-    - Feature 1 / User Story 1
-        - Description
-        - Size (S, M, L, XL)
-        - Rough designs (if needed)
+- Functional requirements
+    - User login/register system
+        - User is able to create a new account, log in, change account details and delete the account.
+        - Medium
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
     - Feature X / User Story X

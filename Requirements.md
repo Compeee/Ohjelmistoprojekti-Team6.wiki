@@ -1,7 +1,7 @@
 
 - General information
-    - Description - describe what you are building and for who.
-    - User Needs - explain the user needs for this software.
+    - Description - Building a eLibrary service for customers
+    - User Needs - User needs a device that can access the web
     - Assumptions and Dependencies - what assumptions are you making that could cause an error in your approach? Is the project reliant on any other factors that could affect the development of the software?
  Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
     - Frontend

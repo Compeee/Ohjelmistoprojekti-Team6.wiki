@@ -1,0 +1,4 @@
+
+- Architecture
+- Database
+- User interface

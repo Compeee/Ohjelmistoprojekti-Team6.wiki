@@ -3,14 +3,10 @@
     - Description - Building a eLibrary service for customers
     - User Needs - User needs a device that can access the web
 - Technical requirements
-    - Frontend
-     * React
-    - Backend
-     - Spring?
-    - Database 
-     - PostgreSQL
-    - Cloud
-     - Heroku? AWS?
+    - Frontend - React
+    - Backend - Spring Boot?
+    - Database - PostgreSQL 
+    - Cloud - Heroku? AWS ?
 - Functional requirements
     - User login/register system
         - User is able to create a new account, log in, change account details and delete the account.

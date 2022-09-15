@@ -19,9 +19,15 @@
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Admin user 
-        - Admin user is able to edit/delete/add new books, he is also able to see all the registered users.
-        - Large
+    - Admin user book table 
+        - Admin user is able to edit/delete/add new books
+        - Medium
+        - Rough designs (if needed)
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
+    - Admin user can see all the registered users
+        - Admin user is able to see a list of all the registered users
+        - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement

@@ -20,13 +20,13 @@
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
     - Admin books table
-        - Admins are able to edit/delete/add new books
+        - Admin is able to edit/delete/add new books
         - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
     - Admins can see all the registered users
-        - Admins are able to see a list of all the registered users
+        - Admin is able to see a list of all the registered users
         - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented

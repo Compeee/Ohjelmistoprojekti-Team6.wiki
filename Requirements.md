@@ -19,14 +19,14 @@
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Admin user book table 
-        - Admin user is able to edit/delete/add new books
+    - Admin books table
+        - Admins are able to edit/delete/add new books
         - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Admin user can see all the registered users
-        - Admin user is able to see a list of all the registered users
+    - Admins can see all the registered users
+        - Admins are able to see a list of all the registered users
         - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented

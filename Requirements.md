@@ -4,7 +4,7 @@
     - User Needs - User needs a device that can access the web
 - Technical requirements
     - Frontend - React
-    - Backend - Spring Boot?
+    - Backend - Spring Boot
     - Database - PostgreSQL 
     - Cloud - Heroku? AWS ?
 - Functional requirements

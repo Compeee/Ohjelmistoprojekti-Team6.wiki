@@ -9,8 +9,8 @@ Landing Page
 - DoD (Definition of Done)
     - [Example](https://www.knowledgehut.com/tutorials/scrum-tutorial/definition-of-done)
 - Links to other pages:
-    - Requirements
-    - Scrum
-    - Design
-    - Testing
-    - Installation and Maintenance
+    - [Requirements](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Requirements)
+    - [Scrum](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Scrum)
+    - [Design](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Design)
+    - [Testing](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Testing)
+

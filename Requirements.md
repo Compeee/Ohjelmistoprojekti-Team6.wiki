@@ -19,6 +19,12 @@
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
+    - Admin user 
+        - Admin user is able to edit/delete/add new books, he is also able to see all the registered users.
+        - Large
+        - Rough designs (if needed)
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
 - Non-functional requirements (can be own page)
     - Laws
     - Security

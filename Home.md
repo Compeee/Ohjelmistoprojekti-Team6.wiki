@@ -1,4 +1,3 @@
-Landing Page
 - Project information
     - eLibrary
     - Working online library

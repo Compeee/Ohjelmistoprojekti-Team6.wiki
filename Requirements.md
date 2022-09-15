@@ -31,6 +31,12 @@
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
+    - Book search / filter
+        - User is able to filter books by genre / search by name
+        - Large
+        - Rough designs (if needed)
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
 - Non-functional requirements (can be own page)
     - Laws
     - Security

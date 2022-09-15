@@ -2,21 +2,24 @@
 - General information
     - Description - Building a eLibrary service for customers
     - User Needs - User needs a device that can access the web
-    - Assumptions and Dependencies - what assumptions are you making that could cause an error in your approach? Is the project reliant on any other factors that could affect the development of the software?
- Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
+- Technical requirements
     - Frontend
+     - React
     - Backend
-    - Database
+     - Spring?
+    - Database 
+     - PostgreSQL
     - Cloud
+     - Heroku? AWS?
 - Functional requirements
     - User login/register system
         - User is able to create a new account, log in, change account details and delete the account.
-        - Medium
+        - Large
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Feature X / User Story X
-        - Description
-        - Size (S, M, L, XL)
+    - Borrowing a book
+        - User is able to borrow a book once he has created an account and logged in
+        - Medium
         - Rough designs (if needed)
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement

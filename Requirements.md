@@ -23,12 +23,12 @@
         - Medium
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Admin books table
+    - Table of all the books 
         - Admin is able to edit/delete/add new books
         - Medium
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
-    - Admins can see all the registered users
+    - List of registered users
         - Admin is able to see a list of all the registered users
         - Medium
         - Acceptance test - how to test that this implemented

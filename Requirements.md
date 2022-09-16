@@ -18,6 +18,11 @@
         - Medium
         - Acceptance test - how to test that this implemented
         - Link to issue or requirement
+    - Renewing a loan
+        - User is able to renew loans 
+        - Medium
+        - Acceptance test - how to test that this implemented
+        - Link to issue or requirement
     - Admin books table
         - Admin is able to edit/delete/add new books
         - Medium

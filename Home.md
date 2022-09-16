@@ -1,6 +1,6 @@
 - Project information
     - eLibrary
-    - Working online library
+    - Online library with all the core functions of a real library
     - Eero Kaarnalehto, Tuomo Aaltonen, Perttu Hakala, Ville Ollila
     - Practices
 - WoW (Ways of Working)

@@ -1,5 +1,3 @@
-
-Testing Page
 - Testing strategy - when and where and how
     - Automated
     - Manual

@@ -1,10 +1,10 @@
 Sprint 2 19/09/22
 
 Attendees:
-Tuomo Aaltonen
-Eero Kaarnalehto
-Perttu Hakala
-Ville Ollila
+- Tuomo Aaltonen
+- Eero Kaarnalehto
+- Perttu Hakala
+- Ville Ollila
 
 Topics:
 - [Trello](https://trello.com/invite/b/Me5LrJPo/6e577f12dfe5c3c655fa8d02551a7649/elibrary-project)

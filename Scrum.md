@@ -4,4 +4,3 @@
 - Links to a sprint specific wiki page (There is roughly time for 7 two week sprints)
     - [Sprint 1](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-1)
     - [Sprint 2](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-2)
-    - Sprint X

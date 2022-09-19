@@ -1,5 +1,5 @@
 - Decided scrum practices
-- Product Backlog items or link to the backlog
+- Product Backlog - [Trello](https://trello.com/b/Me5LrJPo/elibrary-project)
 - Links to a sprint specific wiki page (There is roughly time for 7 two week sprints)
     - [Sprint 1](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-1)
     - [Sprint 2](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-2)

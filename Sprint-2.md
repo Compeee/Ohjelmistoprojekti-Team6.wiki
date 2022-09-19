@@ -1,4 +1,4 @@
-Sprint 2 19/09/22
+Sprint 2 19/09/22 - 02/10/22
 
 Attendees:
 - Tuomo Aaltonen

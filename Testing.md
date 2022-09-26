@@ -1,9 +1,5 @@
 - Testing strategy - when and where and how
-    - Automated
-    - Manual
-    - Regression 
-    - Smoke
-    - Acceptance
+    - Unit testing with JUnit
 - Tools (Postman, etc)
 - Manual test cases
     - Test Case 1

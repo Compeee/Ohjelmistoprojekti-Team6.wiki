@@ -1,5 +1,5 @@
 - Testing strategy - when and where and how
-    - Unit testing with JUnit
+    - Backend Unit testing with JUnit
 - Tools (Postman, etc)
 - Manual test cases
     - Test Case 1

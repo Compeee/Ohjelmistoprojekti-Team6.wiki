@@ -2,6 +2,7 @@
 - Architecture
 - Database
 
-![image](https://user-images.githubusercontent.com/60407896/192284178-a1327d24-ba07-4f88-a107-2dab965547cd.png)](https://i.imgur.com/HVgFAKY.png)
+![image](https://user-images.githubusercontent.com/60407896/192284761-7c0fa857-49e0-44d7-a4c0-d866f904878b.png)
+
 
 - User interface

@@ -5,6 +5,6 @@
 
 - Database
 
-![image](https://user-images.githubusercontent.com/60407896/192293797-227fa058-32fa-4509-8c86-1f3d23931118.png)
+![image](https://user-images.githubusercontent.com/60407896/193562352-8d005bbc-7d25-4cac-a613-3be48b2896d3.png)
 
 - User interface

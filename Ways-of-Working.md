@@ -2,6 +2,7 @@
 *  Ask for help when needed
 *  Attend biweekly meeting every other Monday at 14:00 – 15:00
 *  Join meetings on time
+*  Inform team in slack when finished part
 
 
 ## Version Control Rules

@@ -25,6 +25,8 @@
 
 ### User loans page where users can see their active loans, borrow books or renew loans.
 
+![loans](https://i.imgur.com/KlcLcgV.png)
+
 ## Admin Pages:
 
 ### Home page potentially scrapped but WIP

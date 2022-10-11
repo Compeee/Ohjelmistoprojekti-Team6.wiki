@@ -3,6 +3,7 @@
     - Online library with all the core functions of a real library
     - Eero Kaarnalehto, Tuomo Aaltonen, Perttu Hakala, Ville Ollila
     - Practices
+    - [Trello](https://trello.com/b/Me5LrJPo/elibrary-project)
 - WoW (Ways of Working)
     - [Example](https://www.swarmia.com/blog/agile-team-working-agreements/?utm_term=agile%20ways%20of%20working&utm_campaign=SRH-WA-EU-EN&utm_source=adwords&utm_medium=ppc&hsa_acc=6644081770&hsa_cam=16463390791&hsa_grp=134848023595&hsa_ad=585675515707&hsa_src=g&hsa_tgt=kwd-75153659113&hsa_kw=agile%20ways%20of%20working&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwi8iXBhBeEiwAKbUofQNEcO3ou_dv2LQpc_-egTJ4F9wvYLPmbvowLJVOAoWoO0ZQZI-x0RoCvyIQAvD_BwE)
 - DoD (Definition of Done)

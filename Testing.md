@@ -44,11 +44,7 @@ Example test:
 
 ## Tables:
 
-### Smoke Testing
-
-### Sanity Testing
-
-### Regression Testing
+[Table for test cases](https://github.com/Compeee/Ohjelmistoprojekti-Team6/blob/main/documents/testcases/testcases.xlsx)
 
 
 

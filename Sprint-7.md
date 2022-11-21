@@ -24,7 +24,7 @@ Tasks for the next Sprint:
 
 - Cloud Configuration | Perttu Hakala
 
-- Backend fix loans error && user & admin call permissions | Eero Kaarnalehto
+- Backend fix loans error & user/admin call permissions | Eero Kaarnalehto
 
 - Fetch query | Ville Ollila
 

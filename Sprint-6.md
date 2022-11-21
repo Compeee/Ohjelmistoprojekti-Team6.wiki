@@ -28,3 +28,5 @@ Tasks for the next Sprint:
 - Backend continues | Ville Ollila & Eero Kaarnalehto
 
 Next Sprint Meeting 14/11/22 same time
+
+UPDATE: Sprint Meeting delayed to 21/11/22

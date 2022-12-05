@@ -22,11 +22,9 @@ Tasks previous sprint:
 
 Tasks for the next Sprint:
 
-- Remove username labels from login | Tuomo Aaltonen
+- Remove username labels from login | Anyone
 
-- Usenavigate functionality for browserrouter | Tuomo Aaltonen
-
-- Fix navbar gaps | Tuomo Aaltonen
+- Usenavigate functionality for browserrouter | Anyone
 
 - Setup Azure Cloud again | Perttu Hakala & Tuomo Aaltonen
 

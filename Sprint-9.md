@@ -27,11 +27,13 @@ Tasks previous sprint:
 
 Tasks for the next Sprint:
 
-- Loans page renewal and loans functions | everyone
+- Loans page renewal and loans functions | Ville Ollila
 
 - Fix gaps in navbar | everyone
 
 - User settings panel button to navbar | everyone
+
+- API documentation | Eero Kaarnalehto
 
 - Admin pages users list & books management functions | everyone
 

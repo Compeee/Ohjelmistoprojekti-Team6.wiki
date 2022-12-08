@@ -36,5 +36,5 @@ Tasks for the next Sprint:
 
 - Data to tables | Ville Ollila
 
-Next Sprint Meeting 28/11/22 same time
+Next Sprint Meeting 05/12/22 same time
 

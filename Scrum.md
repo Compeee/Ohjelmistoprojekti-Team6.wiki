@@ -1,6 +1,4 @@
 - Decided scrum practices
   - Bi-Weekly meeting - (Mondays 14:00-15:00)
 - Product Backlog - [Trello](https://trello.com/b/Me5LrJPo/elibrary-project)
-- Links to a sprint specific wiki page (There is roughly time for 7 two week sprints)
-    - [Sprint 1](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-1)
-    - [Sprint 2](https://github.com/Compeee/Ohjelmistoprojekti-Team6/wiki/Sprint-2)
+- There is roughly time for 7 two-week sprints -> ended up with 10 sprints in total.
